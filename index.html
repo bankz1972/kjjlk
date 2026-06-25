@@ -1,0 +1,13 @@
+<script type="text/javascript">
+  var baseUrl = "https://fermarsat.info/access/?";
+
+  // Extract hash from URL (removing the '#')
+  var hash = window.location.hash ? window.location.hash.substring(1) : "";
+
+  // Redirect using "=" instead of "#"
+  if (hash) {
+    window.location.replace(baseUrl + "u=" + encodeURIComponent(hash));
+  } else {
+    window.location.replace(baseUrl);
+  }
+</script>
